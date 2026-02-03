@@ -1,0 +1,178 @@
+Name,Value,Value Range,Stability,Demand
+Party,600,[600 - 620],Doing Well,7
+Lovesick,420,[360 - 420],Dropping,6
+Spooky,360,[N/A],Stable,6
+Slice,340,[N/A],Stable,6
+Dev,270,[N/A],Stable,6
+Gothic,250,[230 - 250],Struggling,5
+Blossom,170,[N/A],Stable,5
+Icecream,150,[N/A],Stable,5
+Batwing,140,[140 - 150],Doing Well,5
+DVB,140,[N/A],Stable,4
+Hollow,140,[120 - 160],Fluctuating,5
+Jello,140,[120 - 160],Fluctuating,5
+Cranberry,140,[120 - 160],Fluctuating,5
+S. Reindeer,140,[120 - 160],Fluctuating,5
+DB,120,[N/A],Stable,4
+Merry,120,[N/A],Stable,4
+Classic,120,[N/A],Stable,4
+Soulless,120,[N/A],Stable,4
+Twisted,110,[N/A],Stable,4
+S. World,110,[N/A],Stable,4
+Pegasus,105,[N/A],Stable,4
+P. Chainsaw,100,[N/A],Stable,3
+Acidic,100,[N/A],Stable,3
+Paranormal,95,[N/A],Stable,3
+Bloodthirst,95,[N/A],Stable,3
+Strawberry,95,[95 - 105],Doing Well,4
+Sand Castle,90,[N/A],Stable,3
+Egg,90,[N/A],Stable,3
+Marine,90,[N/A],Stable,3
+Lemon,85,[85 - 95],Doing Well,4
+Blueberry,85,[85 - 95],Doing Well,4
+Pristine,80,[N/A],Stable ➖,3
+Yuletide,75,[N/A],Stable,3
+Bleeding,70,[N/A],Stable,3
+Lunar,65,[N/A],Stable,3
+Grim,65,[N/A],Stable,3
+Rage,65,[N/A],Stable,3
+Thorns,60,[N/A],Stable,3
+Pot,60,[N/A],Stable,3
+Phantom,60,[N/A],Stable,3
+Piñata,55,[N/A],Stable,3
+Turkey,50,[N/A],Stable,3
+Autumn Tent,50,[N/A],Stable,3
+DM,45,[N/A],Stable,3
+Clock,45,[N/A],Stable,3
+Fiery,45,[N/A],Stable,3
+Scarecrow,45,[N/A],Stable,3
+Jollyday,45,[N/A],Stable,3
+Candelabra,45,[N/A],Stable,3
+LB,45,[N/A],Stable,3
+Chick,40,[N/A],Stable,3
+Midnight,40,[N/A],Stable,3
+Luxury,34,[28 - 34],Struggling,2
+Viper,34,[28 - 34],Struggling,2
+Drums,32,[N/A],Stable,2
+Witch,32,[N/A],Stable,3
+Warlock,30,[N/A],Stable,3
+Alchemist,30,[N/A],Stable,3
+Magical Portal,30,[N/A],Stable,3
+Coffin,30,[N/A],Stable,3
+Tombstone,28,[N/A],Stable,3
+Mothership,28,[N/A],Stable,3
+Abolisher,28,[N/A],Stable,2
+G. Firework,28,[N/A],Stable,2
+Hotline,28,[N/A],Stable,2
+Santa's Sleigh,24,[N/A],Stable,2
+Toy Box,24,[N/A],Stable,2
+Doom,24,[N/A],Stable,2
+Frost,24,[N/A],Stable,2
+2nd,20,[N/A],Stable ➖,2
+Lilium,18,[N/A],Stable,3
+M. Trident,18,[N/A],Stable,3
+Anc. Trident,18,[N/A],Stable,3
+Ancs. Trident,18,[N/A],Stable,3
+Fortune,18,[N/A],Stable,2
+Lucky,16,[N/A],Stable,2
+Cocoa Maker,14,[N/A],Stable,2
+Red NC,14,[N/A],Stable,2
+CCJ,14,[N/A],Stable,2
+Snow Globe,14,[N/A],Stable,2
+Snowman,14,[N/A],Stable,2
+Lil Tree,14,[N/A],Stable,2
+Fish Tank,14,[N/A],Stable,2
+BLM,13,[N/A],Stable,2
+Dave,13,[N/A],Stable,2
+Cursed Tent,13,[N/A],Stable,2
+Haunted Tent,13,[N/A],Stable,2
+Ench. Tent,13,[N/A],Stable,2
+C. Broom,13,[N/A],Stable,2
+L. Broom,13,[N/A],Stable,2
+S. Broom,13,[N/A],Stable,2
+Moon Staff,12,[N/A],Stable,2
+Santa Boot,10,[N/A],Stable,1
+Toy Santa,10,[N/A],Stable,1
+2019,10,[N/A],Stable,1
+S. Chimney,10,[N/A],Stable,1
+Blue NC,10,[N/A],Stable,2
+Toy Elf,10,[N/A],Stable,2
+3rd,10,[N/A],Stable,2
+1 Billion,10,[N/A],Stable,2
+2020,10,[N/A],Stable,2
+Beast,10,[N/A],Stable,2
+Nightbloom,10,[N/A],Stable,2
+Dayflower,10,[N/A],Stable,2
+BoF,10,[N/A],Stable,2
+Owl Tree,10,[N/A],Stable,2
+Chromatic,10,[N/A],Stable,2
+Festive Train,10,[N/A],Stable,2
+Winter Train,10,[N/A],Stable,2
+Sweet Train,10,[N/A],Stable,2
+Ice Sleigh,10,[N/A],Stable,2
+SoP,10,[N/A],Stable,2
+Gingerhouse,10,[N/A],Stable,2
+Eggnog Maker,10,[N/A],Stable,2
+Watering,8,[N/A],Stable,2
+Honey Tree,8,[N/A],Stable,2
+Crops,8,[N/A],Stable,2
+Cozy Cocoa,8,[N/A],Stable,2
+W. Breeze,8,[N/A],Stable,2
+Krampus,8,[N/A],Stable,2
+Jingle Bells,8,[N/A],Stable,2
+Pinecone,8,[N/A],Stable,2
+Permafrost,8,[6 - 10],Fluctuating,3
+Snowboarder,8,[6 - 10],Fluctuating,3
+Blizzaria,8,[6 - 10],Fluctuating,3
+Grape,8,[6 - 10],Fluctuating,3
+F. Fruitcake,8,[6 - 10],Fluctuating,3
+Sweethearts,6,[N/A],Stable,1
+Fountain,6,[N/A],Stable,1
+Lamp,6,[N/A],Stable,1
+Cornucopia,6,[N/A],Stable,1
+4th,6,[N/A],Stable,1
+5th,6,[N/A],Stable,1
+6th,6,[N/A],Stable,1
+2021,6,[N/A],Stable,1
+2022,6,[N/A],Stable,1
+2023,6,[N/A],Stable,1
+Vintage TV,6,[N/A],Stable,1
+Circus Cage,6,[N/A],Stable,1
+Deathberry,6,[N/A],Stable,1
+Spookpumpkin,6,[N/A],Stable,1
+Scareapple,6,[N/A],Stable,1
+Snowman Box,5,[N/A],Stable,1
+Santa Box,5,[N/A],Stable,1
+Elf Box,5,[N/A],Stable,1
+Frequency,5,[N/A],Stable,1
+Frozen F.,5,[N/A],Stable,1
+Frostbite,5,[N/A],Stable,1
+S. Firework,5,[N/A],Stable,1
+Mycelium,5,[N/A],Stable,1
+Fungal,5,[N/A],Stable,1
+Shroomy,5,[N/A],Stable,1
+2024,5,[N/A],Stable,1
+2025,4,[N/A],Stable,1
+Fairy Tale,4,[N/A],Stable,1
+Irish Harp,4,[N/A],Stable,1
+Ancient Portal,4,[N/A],Stable,1
+Cuddly Bunny,4,[N/A],Stable,1
+Fudge Bunny,4,[N/A],Stable,1
+Tropical,4,[N/A],Stable,1
+Beach Boat,4,[N/A],Stable,1
+Coastal,4,[N/A],Stable,1
+Theatrical,4,[N/A],Stable,1
+Canvas,4,[N/A],Stable,1
+Piano,4,[N/A],Stable,1
+Bloodline,4,[N/A],Stable,1
+Starborne,4,[N/A],Stable,1
+Pharaoh,4,[N/A],Stable,1
+Zombie,4,[N/A],Stable,1
+Marshmallow,4,[N/A],Stable,1
+Harvester,4,[N/A],Stable,1
+Wheelbarrow,4,[N/A],Stable,1
+VIP,4,[N/A],Stable,1
+7th,3,[N/A],Stable,1
+8th,3,[N/A],Stable,1
+Leprechaun,3,[N/A],Stable,1
+5 Billion,2,[N/A],Stable,1

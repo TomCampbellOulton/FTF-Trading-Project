@@ -1,0 +1,6 @@
+{
+    "host": "DatabaseHostName",
+    "user": "DatabaseUsername",
+    "password": "YourDatabasePassword",
+    "database": "DatabaseName"
+}
